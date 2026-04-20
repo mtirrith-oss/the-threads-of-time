@@ -1,0 +1,7 @@
+{
+  "name": "LeGarage",
+  "description": "Premium automotive marketplace for buying and selling high-performance and luxury vehicles with trusted escrow and delivery services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
